@@ -1,0 +1,4 @@
+transaction_id,account_id,amount,currency,type,status,created_at
+TX-3001,ACC-01,15000.50,ARS,credit,settled,2026-07-01T09:15:00
+TX-3002,ACC-77,320.00,USD,debit,settled,2026-07-01T10:20:00
+TX-3003,ACC-02,7800.00,ARS,debit,settled,2026-07-02T11:00:00

@@ -1,0 +1,7 @@
+transaction_id,account_id,amount,currency,type,status,created_at
+TX-2001,ACC-01,15000.50,ARS,credit,settled,2026-07-01T09:15:00
+TX-2002,ACC-02,-320.00,USD,debit,settled,2026-07-01T10:20:00
+TX-2002,ACC-02,320.00,USD,debit,settled,2026-07-01T10:20:00
+TX-2004,ACC-99,1250000.00,BTC,credit,settled,2026-07-02T14:30:00
+TX-2005,ACC-02,45.75,USD,transfer,pending,not-a-date
+TX-2006,,98000.00,ARS,debit,settled,2026-07-03T16:45:00

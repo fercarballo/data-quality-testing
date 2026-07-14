@@ -1,0 +1,9 @@
+transaction_id,account_id,amount,currency,type,status,created_at
+TX-1001,ACC-01,15000.50,ARS,credit,settled,2026-07-01T09:15:00
+TX-1002,ACC-02,320.00,USD,debit,settled,2026-07-01T10:20:00
+TX-1003,ACC-01,7800.00,ARS,debit,settled,2026-07-02T11:00:00
+TX-1004,ACC-03,1250000.00,ARS,credit,settled,2026-07-02T14:30:00
+TX-1005,ACC-02,45.75,USD,credit,pending,2026-07-03T08:05:00
+TX-1006,ACC-04,98000.00,ARS,debit,settled,2026-07-03T16:45:00
+TX-1007,ACC-03,510.20,USD,debit,settled,2026-07-04T12:10:00
+TX-1008,ACC-01,23000.00,ARS,credit,settled,2026-07-04T18:00:00
